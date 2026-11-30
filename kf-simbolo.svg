@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-4 2 256 156" role="img" aria-label="KF - Kohler e Freitas Software">
+  <defs>
+    <linearGradient id="kfOuro" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#E3B65C"/>
+      <stop offset="1" stop-color="#B07A26"/>
+    </linearGradient>
+  </defs>
+  <!-- órbita -->
+  <ellipse cx="124" cy="80" rx="122" ry="68" transform="rotate(-10 124 80)" fill="none"
+           stroke="url(#kfOuro)" stroke-width="8" stroke-linecap="round"
+           pathLength="100" stroke-dasharray="50 30 20"/>
+  <!-- monograma (contorno branco recorta a órbita e separa as peças) -->
+  <g stroke="#FFFFFF" stroke-width="6" stroke-linejoin="round" paint-order="stroke">
+    <path fill="#14161A" d="M20 20H52V84L116 20H160L52 128V140H20Z"/>
+    <path fill="url(#kfOuro)" d="M162 20H228L214 46H136Z"/>
+    <path fill="url(#kfOuro)" d="M116 66H206L192 92H90Z"/>
+    <path fill="url(#kfOuro)" d="M86 96L130 140H86L64 118Z"/>
+  </g>
+</svg>
