@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 170" role="img" aria-label="Kohler e Freitas Software">
+  <defs>
+    <linearGradient id="kfOuroH" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#E3B65C"/>
+      <stop offset="1" stop-color="#B07A26"/>
+    </linearGradient>
+  </defs>
+  <g transform="translate(8 5)">
+    <ellipse cx="124" cy="80" rx="122" ry="68" transform="rotate(-10 124 80)" fill="none"
+             stroke="url(#kfOuroH)" stroke-width="8" stroke-linecap="round"
+             pathLength="100" stroke-dasharray="50 30 20"/>
+    <g stroke="#FFFFFF" stroke-width="6" stroke-linejoin="round" paint-order="stroke">
+      <path fill="#14161A" d="M20 20H52V84L116 20H160L52 128V140H20Z"/>
+      <path fill="url(#kfOuroH)" d="M162 20H228L214 46H136Z"/>
+      <path fill="url(#kfOuroH)" d="M116 66H206L192 92H90Z"/>
+      <path fill="url(#kfOuroH)" d="M86 96L130 140H86L64 118Z"/>
+    </g>
+  </g>
+  <rect x="282" y="45" width="2" height="80" fill="#D9D9D9"/>
+  <text x="304" y="92" font-family="Montserrat, Inter, Arial, sans-serif" font-size="36" font-weight="800" fill="#14161A" letter-spacing="1">KOHLER &amp; FREITAS</text>
+  <text x="306" y="124" font-family="Montserrat, Inter, Arial, sans-serif" font-size="17" font-weight="600" fill="#B07A26" letter-spacing="9">SOFTWARE</text>
+</svg>

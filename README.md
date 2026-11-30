@@ -38,8 +38,9 @@ Página estática servida pelo **GitHub Pages** com domínio próprio.
 
 | Arquivo | Função |
 | --- | --- |
-| `index.html` | Landing page (HTML + CSS, sem build) |
-| `favicon.svg` | Ícone do site |
+| `index.html` | Landing page (HTML + CSS + um script pequeno para o menu no celular, sem build) |
+| `kf-logo-horizontal.svg` | Logo horizontal (cabeçalho e rodapé) |
+| `kf-simbolo.svg` | Símbolo KF (ícone do site e ilustração) |
 | `CNAME` | Domínio personalizado `kfsoft.com.br` |
 
 Para rodar localmente:
